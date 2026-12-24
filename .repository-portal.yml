@@ -1,0 +1,20 @@
+version: 1
+repository: "bradgeigermanager-sketch/Forms-and-Templates-Library"
+title: "Forms and Templates Library"
+description: "A source-linked discovery view for form-oriented artifacts and reusable templates."
+welcome: "Use the catalogue to inspect available template files. Inclusion does not imply that a form is current, approved, or suitable for a particular legal or operational use."
+start_here:
+  - "README.md"
+sections:
+  - title: "Forms and templates"
+    include:
+      - "**/*template*"
+      - "**/*form*"
+      - "**/*.json"
+exclude:
+  - "private/**"
+  - "**/private/**"
+  - "**/.env*"
+  - "**/*secret*"
+  - "**/*credential*"
+  - "**/*personal*"
